@@ -1,0 +1,30 @@
+Package: ganjR
+Title: Access and Visualize Persian Poetry from Ganjoor
+Version: 0.0.0.9000
+Authors@R: c(
+    person("Amin", "Roshani", email = "roshani.amin@gmail.com", role = c("aut", "cre")),
+    person("Abbas", "Tavassoli", email = "Tavassoli.Ab@gmail.com", role = "aut")
+    )
+Description: Lightweight tools to retrieve published Persian poets and poem
+    texts from the public Ganjoor API, and to create word-frequency tables and
+    word clouds for Persian literary text. The package does not redistribute
+    Ganjoor texts; it retrieves data from the API at runtime.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends:
+    R (>= 4.1.0)
+Roxygen: list(markdown = TRUE)
+Imports:
+    dplyr,
+    ggplot2,
+    jsonlite,
+    stringr,
+    rlang,
+    tibble,
+    wordcloud
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/YOUR-GITHUB-USERNAME/ganjR
+BugReports: https://github.com/YOUR-GITHUB-USERNAME/ganjR/issues
+Config/roxygen2/version: 8.0.0
