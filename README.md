@@ -1,5 +1,9 @@
 # ganjR
 
+<p align="center">
+  <img src="man/figures/logo.png" width="200" alt="ganjR logo" />
+</p>
+
 `ganjR` is a small R package for accessing Persian literary texts from the public Ganjoor API and creating simple text-mining outputs such as word-frequency tables and word clouds.
 
 This package is currently experimental and retrieves data from the Ganjoor API at runtime.
