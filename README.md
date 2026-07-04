@@ -81,8 +81,7 @@ Data are retrieved from the public Ganjoor API. Users should cite Ganjoor as the
 
 ## Authors
 
-- Amin Roshani
-- Abbas Tavassoli
+
 
 ## License
 
